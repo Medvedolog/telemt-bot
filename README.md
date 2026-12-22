@@ -41,22 +41,25 @@ telemt-bot/
 
 ## 🛠 Установка
 
+Пакеты бота: [релиз 3.4.0](https://github.com/Medvedolog/telemt-bot/releases/tag/3.4.0). Это отдельный компонент; полевой тест комплекта Telemt Core + LuCI 3.5.16-r4 не подтверждает совместимость бота с r4.
+
 ### Из релизов GitHub (opkg - OpenWrt 21-24)
 
 ```sh
-# Скачивание последнего релиза
-wget https://github.com/Medvedolog/telemt-bot/releases/latest/download/telemt-bot_3.3.31_all.ipk
+# Скачивание IPK из релиза 3.4.0
+wget https://github.com/Medvedolog/telemt-bot/releases/download/3.4.0/telemt-bot_3.4.0_all.ipk
 
 # Установка (рекомендуется установить curl для поддержки SOCKS и резервных IP)
 opkg update
 opkg install curl
-opkg install telemt-bot_3.3.31_all.ipk
+opkg install ./telemt-bot_3.4.0_all.ipk
 ```
 
 ### Из релизов GitHub (apk — OpenWrt 25+)
 
 ```sh
-apk add --allow-untrusted telemt-bot_3.3.31_noarch.apk
+wget https://github.com/Medvedolog/telemt-bot/releases/download/3.4.0/telemt-bot_3.4.0_noarch.apk
+apk add --allow-untrusted ./telemt-bot_3.4.0_noarch.apk
 ```
 
 ## ⚙️ Конфигурация
